@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job application form</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+         box-sizing: border-box;
+    } 
+    body {
+        background-color: #1a1a1a;
+    }
+    .container { 
+        max-width: 900PX;
+        margin: 0 auto ;
+    } 
+    .apply-box {
+        max-width: 600px;
+        padding: 20px;
+        margin: 0 auto;
+        background-color: #fff;
+        margin-top: 50px;
+        box-shadow: 4px 3px 5px rgba(1, 1, 1, 0.1);
+        border-radius: 10px;
+    }
+    h1 {
+        margin-bottom: 7px;
+    }
+   .apply-box .small {
+    font-size: 20px;
+   }
+    .form-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 10px;
+    }
+    .one-label {
+        display: flex;
+        flex-direction: column;
+    }
+    label{
+        font-size: 15px;
+        margin-bottom: 4px;
+    }
+    input, select, textarea {
+        padding: 5px 10px;
+        border: 1px solid black;
+        border-radius: 5px;
+        font-size: 15px;
+    }
+    input:focus {
+     outline-color:  rgb(76, 88, 222);
+    } 
+    textarea:focus {
+        outline-color: rgb(76, 88, 222);
+    }
+    select:focus {
+        outline-color: rgb(76, 88, 222);
+    }
+    .btn {
+        display: flex;
+        flex-direction: column;
+        margin-top: 10px;
+    }
+    button {
+        background-color: #2a59bf;
+        color: #fff;
+        padding: 8px;
+        border: 1px solid blue;
+        border-radius: 4px;
+    }
+    button:hover {
+        background-color: #1b2fae;
+        cursor: pointer;
+    }
+    .textarea-container {
+        grid-column: 1/span 2;
+    }
+    .textarea-container textarea {
+     width: 100%;
+    }
+    @media (max-width: 460px) {
+     .textarea-container {
+        grid-column: 1/span 1;
+    } 
+}   
+</style>
+<body>
+    <div class="container">
+    <div class="apply-box">
+    <h1>Job Application <span class="small">(web)</span></h1>
+
+        <form class="decoraction">  
+        <div class="form-container">    
+        <div class="one-label">   
+         <label for="First Name">First Name</label>   
+        <input type="text" placeholder="Enter First Name " name="First Name" id="first-name" >
+        </div>
+        <div class="one-label">
+        <label for="Last Name">Last Name</label>
+        <input type="text" placeholder="Enter Last Name" name="Last Name" id="last-name" > 
+        </div>
+    
+        <div class="one-label">
+        <label for="Email">Email</label>
+        <input type="email" placeholder="Enter Email" name="Email" >
+        </div>
+        <div class="one-label">
+        <label for="Job Role">Job Role</label>
+         <select name="Select Job Role" id="job-role">
+            <option value="frontend">Frontend Developer</option>
+            <option value="backend">Backend Developer</option>
+            <option value="full_stack">Full Stack Developer</option> 
+            <option value="ui_ux">UI UX Designer</option> 
+         </select>
+         </div> 
+        
+         <div class="textarea-container">
+         <label for="address">Address</label>
+         <textarea name="address" id="address" placeholder="Enter Address" rows="4" cols="50"></textarea>
+         </div> 
+         <div class="one-label">
+            <label for="city">City</label>
+            <input type="text" placeholder="Enter City Name" name="city" id="city">
+         </div>
+         <div class="one-label">
+            <label for="pincode">Pincode</label>
+            <input type="number" placeholder="Enter Pincode Name" name="pincode" id="pincode">
+         </div>
+         <div class="one-label">
+            <label for="date">Date</label>
+            <input type="date" name="date" id="date">
+         </div>
+         <div class="one-label">
+            <label for="upload">Uplaod Your CV</label>
+            <input type="file" name="CV" id="CV">
+         </div>
+         </div>
+         <div class="btn">
+            <button type="submit">Apply Now</button>
+         </div>
+        </form>
+    </div>
+    </div>
+</body>
+</html>
